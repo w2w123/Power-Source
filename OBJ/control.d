@@ -1,0 +1,17 @@
+..\obj\control.o: ..\HARDWARE\CONTROL\control.c
+..\obj\control.o: ..\HARDWARE\CONTROL\control.h
+..\obj\control.o: ..\SYSTEM\sys\sys.h
+..\obj\control.o: ..\SYSTEM\sys\stm32f4xx.h
+..\obj\control.o: ..\SYSTEM\sys\core_cm4.h
+..\obj\control.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdint.h
+..\obj\control.o: ..\SYSTEM\sys\core_cmInstr.h
+..\obj\control.o: ..\SYSTEM\sys\core_cmFunc.h
+..\obj\control.o: ..\SYSTEM\sys\core_cm4_simd.h
+..\obj\control.o: ..\SYSTEM\sys\system_stm32f4xx.h
+..\obj\control.o: ..\SYSTEM\delay\delay.h
+..\obj\control.o: ..\HARDWARE\ADC\adc.h
+..\obj\control.o: ..\HARDWARE\CONTROL\control.h
+..\obj\control.o: ..\HARDWARE\PWM\pwm.h
+..\obj\control.o: ..\SYSTEM\usart\usart.h
+..\obj\control.o: D:\Keil_v5\ARM\ARMCC\Bin\..\include\stdio.h
+..\obj\control.o: ..\HARDWARE\PID\pid.h

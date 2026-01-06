@@ -1,0 +1,14 @@
+--cpu=Cortex-M4.fp
+"..\obj\startup_stm32f40_41xxx.o"
+"..\obj\test.o"
+"..\obj\delay.o"
+"..\obj\sys.o"
+"..\obj\usart.o"
+"..\obj\adc.o"
+"..\obj\pwm.o"
+"..\obj\control.o"
+"..\obj\pid.o"
+--strict --scatter "..\OBJ\test.sct"
+--summary_stderr --info summarysizes --map --load_addr_map_info --xref --callgraph --symbols
+--info sizes --info totals --info unused --info veneers
+--list ".\Listings\test.map" -o ..\OBJ\test.axf
